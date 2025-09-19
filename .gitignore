@@ -1,0 +1,13 @@
+# ROS/Colcon/Catkin build
+build/
+devel/
+install/
+log/
+*.pyc
+*.swp
+*.swo
+__pycache__/
+
+# OS files
+.DS_Store
+Thumbs.db

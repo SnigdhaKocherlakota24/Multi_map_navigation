@@ -1,0 +1,3 @@
+PathConfig:
+  map_path: /home/snigdha/multi_map_navigation/src/multi_map_navigation/maps
+  db_path: /home/snigdha/multi_map_navigation/src/multi_map_navigation/database/cordinate.db

@@ -1,0 +1,6 @@
+geometry_msgs/Pose pose
+string target_map_id
+---
+bool success
+---
+string feedback_msg
